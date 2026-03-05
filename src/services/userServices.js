@@ -1,4 +1,4 @@
-import { destroy, findAll, findById, update, findByemail, create } from "./userRepositories.js";
+import { destroy, findAll, findById, update, findByemail, create } from "../repositories/userRepositories.js";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken"
 

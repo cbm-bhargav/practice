@@ -1,8 +1,8 @@
 import express from "express";
-import RBACMiddleware from "../../middlewares/RBACMiddleware.js";
-import AuthMiddleware from "../../middlewares/authMiddleware.js";
+import RBACMiddleware from "../middlewares/RBACMiddleware.js";
+import AuthMiddleware from "../middlewares/authMiddleware.js";
 import { refreshToken, deleteUserById, getAllUser, getUserById, loginUserByCredential, logoutUser, registerNewUser, updateUserById } from "./userControllers.js";
-import Roles from "../../constants/Roles.js";
+import Roles from "../constants/Roles.js";
 
 const router = express.Router()
 router.post('/register', registerNewUser)

@@ -1,4 +1,4 @@
-import { allUser, deleteUser, loginUser, oneUser, refreshAccessToken, registerUser, updateUser } from "./userServices.js"
+import { allUser, deleteUser, loginUser, oneUser, refreshAccessToken, registerUser, updateUser } from "../services/userServices.js"
 
 export const registerNewUser = async (req,res) => {
     try {

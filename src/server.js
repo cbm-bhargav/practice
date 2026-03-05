@@ -1,6 +1,6 @@
 import express from "express";
 import sequelize from "./config/database.js";
-import router from "./modules/User/userRoutes.js";
+import router from "./routes/userRoutes.js";
 import cookieParser from "cookie-parser";
 import cors from "cors";
 
